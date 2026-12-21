@@ -5,13 +5,16 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "prompt-template-linter"
 version = "0.1.0"
-description = "Parses a system prompt template string, finds {{placeholder}} patterns, counts instructions (lines starting with - or numbered), flags unsafe keywords (e"
+description = "Parses a system prompt template string, finds {{placeholder}} patterns, counts instructions, flags unsafe keywords, and computes a complexity score"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
 authors = [{ name = "Amarel Taylor Scott" }]
 keywords = ["llm", "agents", "ai", "cli"]
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Amarel-Taylor-Scott/prompt-template-linter"
 
 [tool.setuptools]
 py-modules = ["prompt_linter"]
