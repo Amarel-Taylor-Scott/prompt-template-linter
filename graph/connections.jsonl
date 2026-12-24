@@ -1,0 +1,7 @@
+{"from": "github:Amarel-Taylor-Scott/prompt-template-linter", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/prompt-template-linter/README.md#features", "to": "github:Amarel-Taylor-Scott/prompt-template-linter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompt-template-linter/README.md#install--usage", "to": "github:Amarel-Taylor-Scott/prompt-template-linter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompt-template-linter/README.md#related-teleion-labs-ecosystem", "to": "github:Amarel-Taylor-Scott/prompt-template-linter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompt-template-linter/SKILL.md", "to": "github:Amarel-Taylor-Scott/prompt-template-linter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompt-template-linter/prompt_linter.py", "to": "github:Amarel-Taylor-Scott/prompt-template-linter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/prompt-template-linter/test_prompt_linter.py", "to": "github:Amarel-Taylor-Scott/prompt-template-linter", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
